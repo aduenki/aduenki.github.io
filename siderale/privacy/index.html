@@ -19,7 +19,7 @@
 </head>
 <body>
 <h1>Siderale — Privacy Policy</h1>
-<p><em>Effective 23 October 2026</em></p>
+<p><em>Effective 12 November 2026</em></p>
 <p>
   Siderale shows how good the coming nights are for stargazing at the sites you save.
   This page says what leaves your phone, and it is short because little does.
@@ -27,14 +27,20 @@
 <p>
   When you add a site or move one, its position rounded to about a kilometre is sent to
   Open-Meteo to fetch the forecast and the terrain height, and once to Apple's geocoder to
-  find its time zone. If you choose the position on a map, the map tiles of the region you browse
+  find its time zone; the height and the zone are asked as soon as the position is entered,
+  before you save. If you choose the position on a map, the map tiles of the region you browse
   come from Apple's servers while the map is open, and your location is shown on it only
-  to start the map where you are; it is not stored. Your sites stay on your phone.
+  to start the map where you are; it is not stored. Your sites stay on your phone and in
+  the backups you make of it.
 </p>
 <p>
   Each forecast request carries the site's position rounded to about a kilometre and
-  nothing else — no name, no account, no identifier. Haze and dust come from Open-Meteo's
-  Air Quality API with the same rounded position. While a notification switch is on or a
+  nothing else of yours: no name, no account, no identifier. Like every web request it
+  also carries what the phone's networking adds by itself: your language setting and the
+  versions of the app and of the system's networking. A forecast is requested when you
+  open the app or come back to it with a forecast older than fifteen minutes, when you
+  switch site, pull to refresh or tap Retry. Haze and dust come from Open-Meteo's Air
+  Quality API with the same rounded position. While a notification switch is on or a
   widget is placed, the app refreshes a few times a day in the background with that
   position. Open-Meteo keeps its server logs, which can hold that rounded position and the
   phone's IP address, for at most 90 days for troubleshooting, and shares them with no one
@@ -45,14 +51,17 @@
   position.
 </p>
 <p>
-  Your observing log, your gear, your sites and your settings stay on your phone; the log
-  leaves it only when you export it yourself. The widget shows the night's score and times
-  on your home and lock screen, never a position. There are no accounts, no analytics, no
-  tracking, no advertising and no third-party software components.
+  Your observing log, your gear, your sites and your settings stay on your phone and in
+  the backups you make of it; beyond that the log leaves it only when you export it
+  yourself, and the exported file holds each night's site with its rounded position and its
+  height. The
+  widget and the notification show the night's score and times and the site's name as you
+  typed it, on your home and lock screen, never a position. There are no accounts, no
+  analytics, no tracking, no advertising and no third-party software components.
 </p>
 <p>
-  Because Siderale itself collects nothing — Open-Meteo receives only the rounded position
-  described above — there is nothing to request, correct or delete. If a future version
+  Because Siderale itself collects nothing — Open-Meteo receives only what is described
+  above — there is nothing to request, correct or delete. If a future version
   changes any of this, this page is updated before that version ships.
 </p>
 <p>
